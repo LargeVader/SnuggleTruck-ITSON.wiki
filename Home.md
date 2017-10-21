@@ -1,5 +1,6 @@
 Welcome to the SnuggleTruck-ITSON wiki!
 
+
 Para seleccionar la ubicación del SDK, JDK y NDK dentro de Unity:
 
 1. En la parte  superior izquierda, click en "Edit/Preferences..."
