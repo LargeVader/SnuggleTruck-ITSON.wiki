@@ -1,4 +1,4 @@
-Welcome to the SnuggleTruck-ITSON wiki!
+# Welcome to the SnuggleTruck-ITSON wiki!
 
 
 Para seleccionar la ubicación del SDK, JDK y NDK dentro de Unity:
